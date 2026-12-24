@@ -4,7 +4,84 @@
     <title>ResearchBuzz - Transformed</title>
     <link>https://researchbuzz.me</link>
     <description>News and resources covering social media, search engines, databases, archives, and other such information collections. Since 1998.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 13:30:26 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 19:51:21 GMT</lastBuildDate>
+    <item>
+      <title>Poetry as Activism</title>
+      <link>https://openpub.udel.edu/projects/poetry-as-activism</link>
+      <description>University of Delaware: &amp;#8220;Poetry as Activism is an open-access, born-digital edited collection published as part of the Mellon-funded Poetry as Activism project at the University of Delaware Library, Museums and Press. Contributors draw on digitized material from the university’s archival collections of twentieth-century American poets to engage with archival materials in new ways.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://openpub.udel.edu/projects/poetry-as-activism</guid>
+    </item>
+    <item>
+      <title>Google removes blog post saying it broke the contract with the web</title>
+      <link>https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754</link>
+      <description>Search Engine Land: &amp;#8220;Google has removed a blog post on the Google Cloud blog that spoke about how AI is changing the web and how to get your website ready for the AI and agentic web. It also said that the &amp;#8216;contract is breaking&amp;#8217; with Google and websites and that &amp;#8216;Far fewer people click through to see the source&amp;#8217; with AI search features and AI search engines.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://searchengineland.com/google-removes-blog-post-saying-it-broke-the-contract-with-the-web-504754</guid>
+    </item>
+    <item>
+      <title>Texas to get $127.5 million from Roblox, GM after settling privacy lawsuits</title>
+      <link>https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/</link>
+      <description>Texas Tribune: &amp;#8220;One of the agreements will require the online gaming service Roblox to pay $75 million, overhaul its guardrails to protect children from predators and inappropriate content and add tools for parents to keep tabs on their children’s activities.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://www.texastribune.org/2026/12/23/texas-attorney-general-ken-paxton-settlements-roblox-gm/</guid>
+    </item>
+    <item>
+      <title>SpaceX: Starlink Can Replace the $42 Billion BEAD Program, So Cancel It</title>
+      <link>https://www.pcmag.com/news/spacex-starlink-can-replace-the-42-billion-bead-program-so-cancel-it</link>
+      <description>PC Mag: &amp;#8220;SpaceX used to be a participant in a $42.5 billion federal program to fund high-speed internet in underserved areas. But now the company says the US should cancel the program, arguing its Starlink satellite internet service can already fill the gap.&amp;#8221; On a scale of 1-10, my anger at this is about 9000.</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://www.pcmag.com/news/spacex-starlink-can-replace-the-42-billion-bead-program-so-cancel-it</guid>
+    </item>
+    <item>
+      <title>Boebert launches Cameo account after House resignation</title>
+      <link>https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/</link>
+      <description>The Hill: &amp;#8220;Former Rep. Lauren Boebert (R-Colo.) announced Monday she would begin collecting payments for personalized videos on the platform Cameo just hours after resigning from Congress. The Colorado Republican is charging upward of $300 for videos averaging 37 seconds in duration, according to her Cameo page, with the ability to chat directly with her starting at $19.99.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://thehill.com/homenews/house/6296427-lauren-boebert-cameo-account-resignation-congress/</guid>
+    </item>
+    <item>
+      <title>LISTEN: Legal Risks in Web Preservation</title>
+      <link>https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/</link>
+      <description>Internet Archive Blog: &amp;#8220;As websites adopt new restrictions to defend against aggressive AI scraping and control how their content is accessed and reused, libraries, archives, and researchers face growing legal and practical challenges to preserving the web. In the latest episode of the Future Knowledge podcast, we bring you a session from the Charleston Conference’s annual Long Arm of the Law series, focused on the legal risks of AI and web scraping.&amp;#8221; A transcript is available.</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://blog.archive.org/2026/12/21/listen-legal-risks-in-web-preservation/</guid>
+    </item>
+    <item>
+      <title>Kremlin-linked sites seed chatbots with false stories, researcher says</title>
+      <link>https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says</link>
+      <description>Euronews: &amp;#8220;A fabricated Macron-Burnham call spread via pro-Kremlin media and the Pravda Network into AI chatbots, Dosimeter researcher Pavel Gurov told Euronews. His team found Kremlin narratives in up to 23% of AI answers about Spain from fake local news sites, although he said the election impact is unknown.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://www.euronews.com/2026/12/22/kremlin-linked-sites-seed-chatbots-with-false-stories-researcher-says</guid>
+    </item>
+    <item>
+      <title>42% of tested websites with &amp;#8216;reject all&amp;#8217; cookies option still loaded tracking services anyway — 97% lack strong Content Security Policy, and 47.9% earn poor or failing marks</title>
+      <link>https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks</link>
+      <description>Tom&amp;#8217;s Hardware: &amp;#8220;According to OpenDingo, it checked 40,215 websites between November and December 2026 and found that only 13,235 of them showed a cookie banner that gave users the option to choose whether they wanted to be tracked. But out of all these 13 thousand websites, only 9,260 had a working &amp;#8216;Reject all&amp;#8217; button, with 42% of them not respecting the visitor’s choice.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://www.tomshardware.com/tech-industry/cyber-security/42-percent-of-tested-websites-with-reject-all-cookies-option-still-loaded-tracking-services-anyway-97-percent-lack-strong-content-security-policy-and-47-9-percent-earn-poor-or-failing-marks</guid>
+    </item>
+    <item>
+      <title>The next private US Moon mission will study lunar dust and bring a historical archive to the Moon</title>
+      <link>https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634</link>
+      <description>The Conversation: &amp;#8220;Even if the rovers and lander never &amp;#8216;wake up&amp;#8217; and phone home again, other experiments on Griffin-1 will continue to represent humankind for eternity. For instance, the Galactic Library to Preserve Humanity is a nickel-based, nano-engraved archival vault storing literature, art and historical records. It is built to survive for millions of years on the Moon.&amp;#8221;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://theconversation.com/the-next-private-us-moon-mission-will-study-lunar-dust-and-bring-a-historical-archive-to-the-moon-296634</guid>
+    </item>
+    <item>
+      <title>What an activist IndieWeb could look like</title>
+      <link>https://tracydurnell.com/2026/12/20/what-an-activist-indieweb-could-look-like/</link>
+      <description>Tracy Durnell: &amp;#8220;Just noodling: If the IndieWeb wanted to be an activist organization (not saying it does, or that this should be the focus), I suspect helping people switch away from Substack would be a fruitful conversion target for getting people off of VC-funded corporate platforms. This might have the added side effect of bringing more women into the IndieWeb, since anecdotally I have noticed a lot of women writing newsletters.&amp;#8221; Good afternoon, Internet&amp;#8230;</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://tracydurnell.com/2026/12/20/what-an-activist-indieweb-could-look-like/</guid>
+    </item>
+    <item>
+      <title>supporting ResearchBuzz on Patreon</title>
+      <link>https://www.patreon.com/ResearchBuzz</link>
+      <description>This newsletter is run by one person who believes you deserve easy access to useful information in the same way you deserve clean food and water. If you want to help keep me stocked with beans, clean socks, and health insurance premium money, please consider If you don&amp;#8217;t have any extra money, please consider sharing and hyping, you can do that for free. I live at Calishat. Some of my homemade search tools, certified daily drivers: MiniGladys, SearchTweaks, and WikiTwister.</description>
+      <pubDate>Thu, 24 Dec 2026 17:49:55 +0000</pubDate>
+      <guid>https://www.patreon.com/ResearchBuzz</guid>
+    </item>
     <item>
       <title>New database found a growing number of AI &amp;#8216;fabrication defence&amp;#8217; cases. Is it a problem for Canada&amp;#8217;s courts?</title>
       <link>https://www.cbc.ca/news/canada/manitoba/court-artificial-intelligence-fabrication-defence-9.7472357</link>
@@ -407,7 +484,7 @@
     <item>
       <title>Data Center Developers Bet Texas Democrats Won’t Derail Them</title>
       <link>https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&amp;#038;smid=url-share</link>
-      <description>New York Times: &amp;#8220;More than 300 data center campuses are operating, under construction or planned in Texas, according to Cleanview, a research firm that tracks these projects and related energy infrastructure. Those not yet underway account for nearly a quarter of the country’s planned data centers, as measured by how much power they would use at full operation.&amp;#8221;</description>
+      <description>New York Times: &amp;#8220;More than 300 data center campuses are operating, under construction or planned in Texas, according to Cleanview, a research firm that tracks these projects and related energy infrastructure. Those not yet underway account for nearly a quarter of the country���s planned data centers, as measured by how much power they would use at full operation.&amp;#8221;</description>
       <pubDate>Mon, 21 Dec 2026 19:27:34 +0000</pubDate>
       <guid>https://www.nytimes.com/2026/12/21/business/energy-environment/texas-data-centers-gina-hinojosa.html?unlocked_article_code=1.ZlE.EOoO.lnByvIDKr8aT&amp;#038;smid=url-share</guid>
     </item>
@@ -456,7 +533,7 @@
     <item>
       <title>AI at School: Do Students Cheat More?</title>
       <link>https://highlandscurrent.org/2026/12/18/ai-at-school-do-students-cheat-more/</link>
-      <description>Highlands Current: &amp;#8220;Several high school students told The Current that cheating is common, especially among seniors. A Beacon student who graduated this year said that, in some classes, cheating has been hard to avoid. &amp;#8216;I have been in classes where the test and the ChatGPT answers got sent to the entire class in the first few minutes of the test,” the student said. “It brought us together as students. It was sociable.&apos;&amp;#8221;</description>
+      <description>Highlands Current: &amp;#8220;Several high school students told The Current that cheating is common, especially among seniors. A Beacon student who graduated this year said that, in some classes, cheating has been hard to avoid. &amp;#8216;I have been in classes where the test and the ChatGPT answers got sent to the entire class in the first few minutes of the test,�� the student said. “It brought us together as students. It was sociable.&apos;&amp;#8221;</description>
       <pubDate>Mon, 21 Dec 2026 19:27:34 +0000</pubDate>
       <guid>https://highlandscurrent.org/2026/12/18/ai-at-school-do-students-cheat-more/</guid>
     </item>
@@ -738,90 +815,6 @@
       <link>https://www.patreon.com/ResearchBuzz</link>
       <description>This newsletter is run by one person who believes you deserve easy access to useful information in the same way you deserve clean food and water. If you want to help keep me stocked with beans, clean socks, and health insurance premium money, please consider If you don&amp;#8217;t have any extra money, please consider sharing and hyping, you can do that for free. I live at Calishat. Some of my homemade search tools, certified daily drivers: MiniGladys, SearchTweaks, and WikiTwister.</description>
       <pubDate>Sun, 20 Dec 2026 16:01:08 +0000</pubDate>
-      <guid>https://www.patreon.com/ResearchBuzz</guid>
-    </item>
-    <item>
-      <title>CT Opens Clean Slate Portal To Check If Criminal Records Were Erased</title>
-      <link>https://ctnewsjunkie.com/2026/12/16/ct-opens-clean-slate-portal-to-learn-if-criminal-record-has-been-cleared/</link>
-      <description>CT News Junkie: &amp;#8220;People who have been convicted of certain low-level offenses now have an online portal to find out if their records have been erased under the state’s Clean Slate Law, Gov. Ned Lamont said Wednesday morning.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://ctnewsjunkie.com/2026/12/16/ct-opens-clean-slate-portal-to-learn-if-criminal-record-has-been-cleared/</guid>
-    </item>
-    <item>
-      <title>Introducing the Rita Zimmerer papers</title>
-      <link>https://gamehistory.org/introducing-the-rita-zimmerer-papers/</link>
-      <description>Video Game History Foundation: &amp;#8220;This is the largest collection we have ever added to our library, with nearly 10,000 pages of correspondence, meeting notes, and planning documents from the career of gaming executive Rita Zimmerer. Zimmerer was vice president of sales and marketing at Sunsoft of America, later serving as the company’s executive vice president and general manager.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://gamehistory.org/introducing-the-rita-zimmerer-papers/</guid>
-    </item>
-    <item>
-      <title>Gmail won’t kill ‘Send as’ after all – but Gmailify and POP still end in 2027</title>
-      <link>https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/</link>
-      <description>ZDNet: &amp;#8220;Earlier this week, Google said that beginning Jan. 2027, it would stop allowing Gmail users to send email from third-party addresses. Now the company says it will rescind that decision, seemingly after receiving overwhelming backlash from users.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://www.zdnet.com/tech/google-keeps-gmail-send-as-ends-gmailify-pop/</guid>
-    </item>
-    <item>
-      <title>Celebrating 15 years of GH Archive</title>
-      <link>https://opensource.googleblog.com/2026/12/celebrating-15-years-of-gh-archive.html</link>
-      <description>Google Open Source Blog: &amp;#8220;Since February 2011, GH Archive has recorded the public event stream of GitHub and made it available for anyone to explore at no cost. What started as a simple idea, capturing public pushes, pull requests, issues, forks, and comments into hourly archives and opening them up on Google BigQuery, grew into one of the most widely used datasets about open source software ever built.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://opensource.googleblog.com/2026/12/celebrating-15-years-of-gh-archive.html</guid>
-    </item>
-    <item>
-      <title>Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore</title>
-      <link>https://www.seroundtable.com/martin-splitt-leaves-google-42794.html</link>
-      <description>Search Engine Roundtable: &amp;#8220;Martin Splitt from the Google Search Relations team, someone we have covered here countless times, someone who I have spoken with countless times, is leaving Google after 8 years. He said the reason is that &amp;#8216;leadership and the search organization at Google have changed,&amp;#8217; which &amp;#8216;means a different attitude at work,&amp;#8217; he explained. He said this different attitude is &amp;#8216;one that I&amp;#8217;m not feeling at home in anymore.&apos;&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://www.seroundtable.com/martin-splitt-leaves-google-42794.html</guid>
-    </item>
-    <item>
-      <title>Brooklyn Public Library Calls on Libraries to Join the Teen Library Advocacy Network</title>
-      <link>https://publiclibrariesonline.org/2026/12/brooklyn-public-library-calls-on-libraries-to-join-the-teen-library-advocacy-network/</link>
-      <description>Public Libraries Online: &amp;#8220;As book bans and challenges continue to affect school and public libraries across the country, libraries are finding creative ways not only to expand access to books but also to involve young people in protecting the freedom to read. Through its Books Unbanned initiative, Brooklyn Public Library (BPL) is calling on libraries nationwide to join its Teen Library Advocacy Network and help develop the next generation of library advocates and community leaders.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://publiclibrariesonline.org/2026/12/brooklyn-public-library-calls-on-libraries-to-join-the-teen-library-advocacy-network/</guid>
-    </item>
-    <item>
-      <title>Google Finance just killed the worst part of checking your stocks on an iPhone</title>
-      <link>https://www.digitaltrends.com/phones/google-finance-just-killed-the-worst-part-of-checking-your-stocks-on-an-iphone/</link>
-      <description>DigitalTrends: &amp;#8220;For months, iPhone users tracking markets using Google had to use a browser tab, while those on Android were using a dedicated app. Finally, the Google Finance app has landed on iPhone, bringing live market data, portfolio tracking, and AI answers to money questions. On December 17, Google announced that the Finance app is rolling out worldwide on iOS after it was made available on Android in June this year.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://www.digitaltrends.com/phones/google-finance-just-killed-the-worst-part-of-checking-your-stocks-on-an-iphone/</guid>
-    </item>
-    <item>
-      <title>Dozens of data brokers broke California’s privacy law</title>
-      <link>https://www.capradio.org/222169</link>
-      <description>CalMatters: &amp;#8220;Many data brokers are failing to comply with a California law requiring them to remove the personal information of residents who use a new online privacy tool, a reporting project by CalMatters and The Markup has found. Out of over 600 brokers, 154 failed to process one or more removal requests from the tool three weeks after the deadline to do so had passed. Twenty-six hadn’t processed any requests at all. And that’s just among readers who agreed to share documents with CalMatters and The Markup.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://www.capradio.org/222169</guid>
-    </item>
-    <item>
-      <title>Russian attack on Ukrainian museum destroys three priceless 18th-century warships</title>
-      <link>https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships</link>
-      <description>The Guardian: &amp;#8220;Three unique 18th-century ships, the jewels of the collection of the Chaika maritime museum in south-eastern Ukraine, have been destroyed by a Russian drone attack.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://www.theguardian.com/world/2026/dec/17/russian-attack-on-ukrainian-museum-destroys-three-priceless-18th-century-warships</guid>
-    </item>
-    <item>
-      <title>ASU leads the creation of a Revolutionary War battlefield digital archive</title>
-      <link>https://news.asu.edu/b/20261217-asu-leads-creation-revolutionary-war-battlefield-digital-archive</link>
-      <description>Arizona State University: &amp;#8220;The Center for Digital Antiquity at Arizona State University’s School of Human Evolution and Social Change is now leading a national partnership to create the Digital Archive of Battlefield Archaeology, an online resource preserving archaeological evidence from the American Revolutionary War.&amp;#8221;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://news.asu.edu/b/20261217-asu-leads-creation-revolutionary-war-battlefield-digital-archive</guid>
-    </item>
-    <item>
-      <title>Cyberdeck Hides Inside Polly Pocket</title>
-      <link>https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/</link>
-      <description>Hackaday: &amp;#8220;The Polly Pocket line of toys has been a staple for young children since the 1980s, with a focus on small size and portability, as the name suggests. In many ways, it’s the perfect platform for a stealth cyberdeck, a style of computer that is also focused on size and portability. That’s just the connection that [Chaos Theory] made when she created this custom computing platform.&amp;#8221; Good morning, Internet&amp;#8230;</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
-      <guid>https://hackaday.com/2026/12/16/cyberdeck-hides-inside-polly-pocket/</guid>
-    </item>
-    <item>
-      <title>supporting ResearchBuzz on Patreon</title>
-      <link>https://www.patreon.com/ResearchBuzz</link>
-      <description>This newsletter is run by one person who believes you deserve easy access to useful information in the same way you deserve clean food and water. If you want to help keep me stocked with beans, clean socks, and health insurance premium money, please consider If you don&amp;#8217;t have any extra money, please consider sharing and hyping, you can do that for free. I live at Calishat. Some of my homemade search tools, certified daily drivers: MiniGladys, SearchTweaks, and WikiTwister.</description>
-      <pubDate>Sun, 20 Dec 2026 13:01:44 +0000</pubDate>
       <guid>https://www.patreon.com/ResearchBuzz</guid>
     </item>
   </channel>
